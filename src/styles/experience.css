@@ -61,22 +61,22 @@
 .exp__hero-face-credit {
   position: fixed;
   left: 50%;
-  top: 58%;
+  top: 51%;
   transform: translate(-50%, -50%);
   z-index: 2;
   margin: 0;
   padding: 0.5rem 1rem;
-  max-width: min(94vw, 40rem);
+  max-width: min(96vw, 52rem);
   text-align: center;
   font-family: 'Inter', system-ui, sans-serif;
-  font-size: clamp(1.25rem, 5.5vw, 2.1rem);
-  font-weight: 600;
-  letter-spacing: 0.035em;
+  font-size: clamp(1.75rem, 8.5vw, 3.15rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
   line-height: 1.35;
-  color: rgba(228, 230, 235, 0.78);
+  color: rgba(236, 238, 242, 0.9);
   text-shadow:
-    0 0 2px rgba(0, 0, 0, 0.95),
-    0 2px 20px rgba(0, 0, 0, 0.8);
+    0 0 3px rgba(0, 0, 0, 0.95),
+    0 3px 28px rgba(0, 0, 0, 0.82);
   pointer-events: none;
   user-select: none;
 }
